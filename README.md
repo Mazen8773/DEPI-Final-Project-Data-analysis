@@ -120,7 +120,7 @@ The project files and deliverables will be organized and linked here as they bec
 - **Final Report and Presentation:*https://github.com/Mazen8773/DEPI-Final-Project-Data-analysis/blob/main/HR_Final_Project_Report.docx
 https://github.com/Mazen8773/DEPI-Final-Project-Data-analysis/blob/main/HR_Final_Project_Presentation.pptx
 * 
-
+google drive link: https://drive.google.com/drive/folders/1jJxVTaXI913ELKLTfACY6oTCMoX2sGp6?usp=drive_link
 ## Tools and Technologies
 
 - **SQL:** Data querying and analysis.
